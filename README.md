@@ -25,8 +25,8 @@ Software engineer in India. I build backend systems and low-level tools.
 $\color{green}{\texttt{currently}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ SWE intern @ Nielsen<br>
 $\color{green}{\texttt{previously}}$&nbsp;&nbsp;&nbsp;~ GSoC '25 @ The JPF Team · LFX '24 @ CNCF<br>
 $\color{green}{\texttt{education}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ B.E. CSE, Chitkara University<br>
-$\color{green}{\texttt{tech stack}}$&nbsp;&nbsp;&nbsp;~ Java · C++ · Go · TypeScript · React · Spring Boot · AWS · Docker · Linux<br>
-$\color{green}{\texttt{fun fact}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ The Room of Requirement is just a well-configured Linux setup.
+$\color{green}{\texttt{tech stack}}$&nbsp;&nbsp;&nbsp;&nbsp;~ Java · C++ · Go · TypeScript · React · Spring Boot · AWS · Docker · Linux<br>
+$\color{green}{\texttt{fun fact}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ The Room of Requirement is just a well-configured Linux setup.
 
 ---
 
