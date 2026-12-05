@@ -1,20 +1,37 @@
-# 💫 About Me:
-🔭 I’m currently working on landing an internship. <br>🤝 I’m looking to collaborate on open source projects. <br>🌱 I’m currently learning go and computer networking.<br>💬 Ask me about Linux, games, harry potter, space and philosophy.  <br>⚡ Fun fact The Hogwarts school motto is "Draco Dormiens Nunquam Titillandus", <br>which is Latin for "Never tickle a sleeping dragon.
+<a href="https://rehan-chalana.vercel.app">
+  <img align="right" width="280" src="./assets/astronaut.png" alt="Astronaut at a laptop" />
+</a>
 
+$\color{green}{\texttt{> hey there, I'm}}$
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rehan-chalana) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/rehan_chalana) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rehanchalanaprsnl@gmail.com) 
+# REHAN CHALANA_
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=RehanChalana&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)](https://github-stats-extended.vercel.app/api?username=RehanChalana&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=catppuccin_mocha)
+$\color{green}{\texttt{Software Engineer | Open Source Contributor}}$
 
-# 🔥 GitLab Stats:
-![GitLab Contributor Stats](https://contributors.gitlab.com/users/RehanChalana/banner.svg)
+> Building scalable systems, exploring low level tech, and turning ideas into real-world impact.
 
-## ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<br clear="all" />
 
+[![Download Resume](https://img.shields.io/badge/Download_Resume-16a34a?style=for-the-badge&logo=readthedocs&logoColor=white)](https://rehan-chalana.vercel.app/resume.pdf)
+[![Get in touch](https://img.shields.io/badge/Get_in_touch-16a34a?style=for-the-badge&logo=maildotru&logoColor=white)](https://rehan-chalana.vercel.app/contact)
+[![Live portfolio](https://img.shields.io/badge/Live_portfolio-16a34a?style=for-the-badge&logo=vercel&logoColor=white)](https://rehan-chalana.vercel.app)
 
+---
 
+$\color{green}{\texttt{> whoami --brief}}$
+
+Software engineer in India. I build backend systems and low-level tools.
+
+$\color{green}{\texttt{currently}}\phantom{x}$ &nbsp;~ SWE intern @ Nielsen<br>
+$\color{green}{\texttt{previously}}$ &nbsp;~ GSoC '25 @ The JPF Team · LFX '24 @ CNCF<br>
+$\color{green}{\texttt{education}}\phantom{x}$ &nbsp;~ B.E. CSE, Chitkara University<br>
+$\color{green}{\texttt{elsewhere}}\phantom{x}$ &nbsp;~ github · linkedin · blog · resume<br>
+$\color{green}{\texttt{fun fact}}\phantom{xx}$ &nbsp;~ The Room of Requirement is just a well-configured Linux setup.
+
+---
+
+[![GitHub](https://img.shields.io/badge/GitHub-16a34a?style=flat-square&logo=github&logoColor=white)](https://github.com/RehanChalana)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-16a34a?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rehan-chalana/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-16a34a?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/rehan_chalana/)
+[![Blog](https://img.shields.io/badge/Blog-16a34a?style=flat-square&logo=rss&logoColor=white)](https://rehan-chalana.vercel.app/blog)
+[![Email](https://img.shields.io/badge/Email-16a34a?style=flat-square&logo=gmail&logoColor=white)](mailto:rehanchalanaprsnl@gmail.com)
