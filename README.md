@@ -4,7 +4,7 @@
 
 $\color{green}{\texttt{> hey there, I'm}}$
 
-### REHAN CHALANA_
+### REHAN CHALANA_ 
 
 $\color{green}{\texttt{Software Engineer | Open Source Contributor}}$
 
