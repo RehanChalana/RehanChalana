@@ -10,11 +10,11 @@ $\color{green}{\texttt{Software Engineer | Open Source Contributor}}$
 
 > Building scalable systems, exploring low level tech, and turning ideas into real-world impact.
 
-<br clear="all" />
-
 [![Download Resume](https://img.shields.io/badge/Download_Resume-16a34a?style=for-the-badge&logo=readthedocs&logoColor=white)](https://rehan-chalana.vercel.app/resume.pdf)
 [![Get in touch](https://img.shields.io/badge/Get_in_touch-16a34a?style=for-the-badge&logo=maildotru&logoColor=white)](https://rehan-chalana.vercel.app/contact)
 [![Live portfolio](https://img.shields.io/badge/Live_portfolio-16a34a?style=for-the-badge&logo=vercel&logoColor=white)](https://rehan-chalana.vercel.app)
+
+<br clear="all" />
 
 ---
 
@@ -25,7 +25,6 @@ Software engineer in India. I build backend systems and low-level tools.
 $\color{green}{\texttt{currently}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ SWE intern @ Nielsen<br>
 $\color{green}{\texttt{previously}}$&nbsp;&nbsp;&nbsp;~ GSoC '25 @ The JPF Team · LFX '24 @ CNCF<br>
 $\color{green}{\texttt{education}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ B.E. CSE, Chitkara University<br>
-$\color{green}{\texttt{elsewhere}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ github · linkedin · blog · resume<br>
 $\color{green}{\texttt{fun fact}}$&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;~ The Room of Requirement is just a well-configured Linux setup.
 
 ---
